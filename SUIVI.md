@@ -65,3 +65,15 @@ Les convocations (PDF) ne sont pas dans le dépôt car elles contiennent les num
 - **TechGirls** (filles de 15 à 17 ans, Algérie éligible, séjour USA de 4 semaines en juillet) : l'appel 2026 a fermé le 20/01/2026 ; l'appel 2027 n'a pas été trouvé : suivre techgirlsglobal.org (en 2026 : ouverture 11/12, clôture 20/01). Concerne Leila seulement (Jawad a 18 ans).
 - **Youth Ambassadors / YLPA** : lycéens de 15 à 18 ans qui ont encore au moins un semestre de lycée après le séjour : ne convient pas à des élèves de terminale (bac en juin 2027).
 - **Yale Young Global Scholars 2027** : date limite **06/01/2027** (aide financière à demander dans le même dossier, jusqu'à la totalité des 7 500 $), âge 16-18 ans au 18/07/2027, séjour de 2 semaines en juin-juillet 2027. Probablement **non éligibles** : programme réservé aux élèves de seconde et première (sophomores et juniors), alors que Jawad (18 ans, né en 2008) et Leila sont en terminale. À confirmer sur globalscholars.yale.edu/eligibility.
+
+## Veille : bourses et programmes pour les études (recherche du 29/12/2026)
+À confirmer sur les sites officiels avant toute démarche (plusieurs dates viennent de sites relais).
+| Programme | Pour qui | Date limite | État |
+|---|---|---|---|
+| Tomorrow's Leaders (ambassade des États-Unis, études au Liban AUB / LAU) | Terminale ou bac 2026, août 2027 | 18/11/2026 | **Fermé** |
+| Stipendium Hungaricum 2027/28 (Hongrie, licence complète) | Jawad et Leila | **15/01/2027 14:00 CET** (un site relais parle du 01/02) | Ouvert, Algérie partenaire |
+| Chinese Government Scholarship (CSC) 2027/28 | moins de 25 ans, admission université d'abord | 15/02/2027 (un autre site : varie jusqu'au 30/05) | Ouvert |
+| Türkiye Bursları 2027 (Turquie, licence) | moins de 21 ans, 70 % minimum (90 % médecine) | ouverture 10/01, **clôture 20/02/2027** | À venir |
+| Google Summer of Code 2027 | **Jawad seulement** (18 ans minimum) | 15 au 30/03/2027 | À préparer (contributions open source) |
+| Yale Young African Scholars | élèves de seconde et première | 20/01/2027 | Probablement non éligibles |
+| France Excellence IFA | Master 2 | | Pas de bourse licence trouvée |
