@@ -1,16 +1,16 @@
 # Suivi : études en France des enfants et projets d'avenir
 
-Dernière mise à jour : **29/12/2026**.
+Dernière mise à jour : **29/12/2026** (convocations reçues).
 
 ## Urgences
 | Quand | Quoi |
 |---|---|
-| **Jeudi 31/12/2026, vers 14:24** | **Jawad** : réserver l'entretien Campus France sur le planning en ligne (mail du 28/12 à 14:24, délai de 72 h). Une absence coûte 10 000 DA, deux absences = exclusion sans remboursement. |
-| Dès que possible | Aller chez Maître Tiriri avec les fiches de corrections (`campus-france/fiches/`). |
-| Avant le 15/03/2027 | Entretiens des deux enfants passés. |
+| **Samedi 23/01/2027 à 8:00** | **Entretien de Jawad ET de Leila**, même créneau, à Campus France Algérie, 1 rue de Tripoli, Hussein Dey (Alger). Convocations reçues le 29/12. Prévoir le trajet depuis Laghouat (arriver la veille). |
+| **Avant le 23/01** | Traductions corrigées par Maître Tiriri (fiches dans `campus-france/fiches/`), puis vérification ici et remplacement sur la plateforme. Imprimer les convocations. |
+| Avant le 23/01 | Compléter à la main les fiches de révision (budget, garant, logement, Al Azhar) et s'entraîner à voix haute. |
 
 ## Jawad (Mohammed Djaouad, né le 25/05/2008)
-- **Dossier validé** par Campus France (mail du 28/12/2026). Entretien en présentiel de 30 min à planifier (voir urgences). Apporter : passeport ou CNI, originaux, CV.
+- **Dossier validé** par Campus France (mail du 28/12/2026). **Entretien réservé : 23/01/2027 à 8:00**, Alger (n° de dossier DZ25-08241). Apporter : le passeport, la convocation imprimée, les originaux, le CV.
 - **TCF Tout public du 14/12/2026** : global 582 = C1 ; orale 541 C1 ; structures 690 C2 ; écrite 555 C1 ; expression écrite 9/20 B1. N° d'attestation déposé sur la plateforme. Type choisi « TCF-DAP » (la liste n'a pas « Tout public ») : ajouter en commentaire « Attestation TCF Tout public ».
 - **Bulletins** : un PDF des originaux et un PDF des traductions par année (2022/23 à 2025/26) + 2026/27 T1 (original arabe reçu). Structure sur la plateforme : une activité « Année de lycée » par année.
 - **Traductions à corriger** (détail dans `fiches/Fiches_corrections_Jawad.pdf`, 9 fiches) :
@@ -22,7 +22,7 @@ Dernière mise à jour : **29/12/2026**.
 - **Fiche de révision** livrée (`fiches/Fiche_revision_Jawad.pdf`). À compléter à la main : budget, garant, logement.
 
 ## Leila (née le 11/06/2010)
-- Dossier : 7 vœux, statut de validation **non connu** ; convocation à l'entretien **pas encore reçue**.
+- Dossier : 7 vœux (n° DZ26-23702). **Convocation reçue : entretien le 23/01/2027 à 8:00**, Alger. Apporter : le passeport, la convocation imprimée, les originaux, le CV.
 - **TCF Tout public du 14/12/2026 (résultat final)** : global 455 = B2 ; orale 487 B2 ; structures 543 C1 ; écrite 369 B1 ; expression écrite 9/20 B1. Déposé, même remarque que Jawad sur « TCF-DAP ».
 - **Bulletins** : originaux par année (2024/25, 2025/26) + 2026/27 T1. Moyennes annuelles : 10,90 (24/25), 13,02 (25/26).
 - **Traductions à corriger** (`fiches/Fiches_corrections_Leila.pdf`, 5 fiches) :
@@ -40,11 +40,11 @@ Voir `campus-france/calendrier.md`. Parcoursup ne concerne pas leur procédure (
 - **En attente** : âge, diplôme, expérience, niveau de français et situation de la conjointe pour estimer le score.
 
 ## À faire, dans l'ordre
-1. Jawad : réserver l'entretien (avant le 31/12).
+1. Imprimer les deux convocations ; organiser le trajet et l'hébergement pour Alger la veille du 23/01.
 2. Porter les fiches de corrections au traducteur ; au retour, envoyer les nouveaux scans pour vérification ligne par ligne.
 3. Remplacer les traductions fautives sur la plateforme (par année), ajouter le commentaire sur le TCF.
 4. Compléter à la main les fiches de révision (budget, logement, Al Azhar).
-5. Leila : suivre la validation du dossier et la convocation.
+5. Préparer l'entretien : fiches de révision, répétition à voix haute des deux enfants.
 6. Confirmer sur la page officielle la date limite de dépôt (15/01/2027 ?).
 
 ## Décisions et règles
@@ -54,5 +54,8 @@ Voir `campus-france/calendrier.md`. Parcoursup ne concerne pas leur procédure (
 
 ## Questions ouvertes
 - Campus France accepte-t-il le TCF « Tout public » à la place du DAP ?
-- Date limite exacte de dépôt pour 2027.
+- Date limite exacte de dépôt pour 2027 (les dossiers sont déjà au stade entretien, donc moins critique).
 - Contact joignable chez Campus France (message déjà rédigé pour la plateforme).
+
+## Note
+Les convocations (PDF) ne sont pas dans le dépôt car elles contiennent les numéros de passeport. Les garder en local ou sur le téléphone.
