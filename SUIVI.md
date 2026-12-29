@@ -75,5 +75,9 @@ Les convocations (PDF) ne sont pas dans le dépôt car elles contiennent les num
 | Chinese Government Scholarship (CSC) 2027/28 | moins de 25 ans, admission université d'abord | 15/02/2027 (un autre site : varie jusqu'au 30/05) | Ouvert |
 | Türkiye Bursları 2027 (Turquie, licence) | moins de 21 ans, 70 % minimum (90 % médecine) | ouverture 10/01, **clôture 20/02/2027** | À venir |
 | Google Summer of Code 2027 | **Jawad seulement** (18 ans minimum) | 15 au 30/03/2027 | À préparer (contributions open source) |
-| Yale Young African Scholars | élèves de seconde et première | 20/01/2027 | Probablement non éligibles |
+| Yale Young African Scholars | officiellement seconde et première | 20/01/2027 | **À tenter sous réserve** : éligibilité à confirmer sur africanscholars.yale.edu, décision de la famille |
 | France Excellence IFA | Master 2 | | Pas de bourse licence trouvée |
+
+
+### Règle du propriétaire (29/12/2026)
+Ne rien écarter d'office : YYGS (06/01/2027), YYAS (20/01/2027), YLPA et Youth Ambassadors restent **à tenter sous réserve** d'éligibilité. Claude signale la réserve, la famille décide.
