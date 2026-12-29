@@ -1,0 +1,75 @@
+avec toutes les aplication que je fait et mon site vitrine a quoi je peut esper postuler mettre en valeur mon travail decouvrir des marché participer a des expo seminaire possibiliter d'imigrer postuler a des offres ect ? quel sont les horisons ? tu connais deja mon profil et tu sait que je veut immigrer
+
+Je relis d'abord ce que j'ai sur vos projets et votre projet d'immigration.
+
+Vos applications et JawlaDev ne donnent pas un droit d'immigrer. Ce sont des preuves de compétence qui servent à trois choses: décrocher un emploi ou des clients à l'étranger, créer une entreprise (la voie la plus naturelle pour vous), et appuyer un dossier d'immigration. Je ne connais pas votre diplôme ni votre expérience IT vérifiable, et c'est ce qui décide de la voie la plus réaliste (voir la fin).
+
+1. Immigration: ce qui est réaliste pour un Algérien développeur
+
+France. Les Algériens relèvent de l'accord franco-algérien de 1968 et non du droit commun des étrangers (CESEDA). Ils ne peuvent donc pas prétendre au « passeport talent », la voie habituelle des développeurs. Aucun nouvel avenant n'était signé en juillet 2026, mais l'accord est en renégociation, donc il faut vérifier avant de bâtir un plan dessus. Les voies qui restent: 
+Accord franco-algérien de 1968 : ce qu’il change vraiment pour les Algériens en France
+ +2
+
+Un contrat de travail avec autorisation de travail, plus difficile à obtenir.
+Les études (Campus France, master) avec passage au travail ensuite.
+La création d'entreprise.
+
+Canada. C'est probablement votre meilleure carte si votre français est solide. Les candidats francophones restent la priorité claire d'Express Entry en 2026. Plus de 55 000 invitations ont été émises dans les tirages de compétence en français cette année. Vos étapes seraient: 
+moving2canada
+cicnews
+
+Passer le TCF Canada.
+Faire évaluer votre diplôme (ECA).
+Calculer votre score CRS.
+Regarder en parallèle les programmes provinciaux et la Francophonie hors Québec.
+Regarder le Québec séparément (PSTQ).
+
+Un diplôme reconnu pèse lourd dans le score.
+
+Allemagne. C'est la voie la plus ouverte aux développeurs sans diplôme. Un informaticien sans diplôme universitaire peut obtenir la Blue Card avec au moins 3 ans d'expérience pertinente sur les 7 dernières années, avec un salaire minimum d'environ 50 700 € en 2026. Une autre voie demande 2 ans d'expérience sur les 5 dernières années et une offre d'emploi qualifiante, avec un seuil de salaire un peu plus bas. Il y a aussi la Chancenkarte, qui permet de chercher un emploi sur place. Il faut que votre expérience soit prouvable comme expérience IT, et un poste de secrétaire ne compte pas. Les contrats, factures et clients de JawlaDev peuvent servir de preuve s'ils sont bien documentés. 
+Residence Permit for Skilled Employees
+ +2
+
+Étapes intermédiaires. Le freelance à distance (Malt, Upwork, contrats directs) vous donne des clients étrangers, des revenus en devises et des références à citer dans un dossier.
+
+2. Marchés et clients à viser
+
+Vos produits (Pompa, Boutika, Sijil, Darsy+, Horeca, Insaat, Infra) sont des SaaS métier, avec des marchés en Algérie et dans le Maghreb.
+
+Station-service, commerce, école, restauration, BTP: PME algériennes, Tunisie, Maroc, Mauritanie, Afrique francophone.
+Sonatrach et sous-traitants: vos outils Infra, requêtes et réservation répondent à de vrais besoins, mais ne publiez rien qui vienne de Sonatrach sans accord écrit.
+Jeux: Oasis Wars sur Roblox est un projet à part, qui vous apporte une visibilité de créateur.
+3. Structures et événements pour vous montrer
+
+En Algérie
+
+Label Startup (startup.dz): il ouvre l'accès au fonds Algeria Startup Fund, aux exonérations fiscales et aux concours nationaux. L'exonération d'IBS dure 4 ans. Il faut une société et un produit structuré, ce qui correspond à JawlaDev. 
+algeriatech
+upgrowth
+Algeria Startup Challenge: la 8e édition était en 2026. 
+afrik
+African Startup Conference à Alger: événement annuel de trois jours sous patronage présidentiel. 
+radioalgerie
+Accélérateurs: Flat6Labs et l'IFC ont lancé « StartAlgeria ». 
+allafrica
+
+À l'étranger
+
+GITEX Africa, Marrakech: du 26 au 28 avril 2027, avec North Star Africa pour les startups et investisseurs. C'est le plus accessible depuis Laghouat. 
+beri
+Pour la suite, VivaTech (Paris, juin), Web Summit (Lisbonne, novembre) et les hackathons en ligne. Je n'ai pas vérifié leurs dates 2027.
+4. Rendre le portfolio crédible
+Une étude de cas par produit: problème, solution, chiffres (temps gagné, utilisateurs), capture d'écran, démo.
+Un profil GitHub propre, avec au moins 2 dépôts publics bien documentés.
+Une page « À propos » qui raconte votre parcours: autodidacte, développeur de solutions pour un grand groupe.
+Une version anglaise de JawlaDev.
+Un CV orienté développeur, distinct de votre CV de secrétaire.
+Pour choisir la voie
+
+Trois réponses me permettraient de vous donner un plan chiffré:
+
+Quel est votre diplôme le plus élevé, et dans quel domaine?
+Quel est votre niveau de français et d'anglais (avez-vous déjà passé un TCF ou un IELTS)?
+Quel âge avez-vous, et partez-vous seul ou avec Rabea et les enfants?
+
+Avec ça, je peux comparer Canada, Allemagne et France sur votre cas, puis préparer le CV, la page portfolio ou un plan d'actions mois par mois.
