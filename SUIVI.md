@@ -59,3 +59,8 @@ Voir `campus-france/calendrier.md`. Parcoursup ne concerne pas leur procédure (
 
 ## Note
 Les convocations (PDF) ne sont pas dans le dépôt car elles contiennent les numéros de passeport. Les garder en local ou sur le téléphone.
+
+## Veille : programmes et loterie (29/12/2026)
+- **DV Lottery (carte verte USA), DV-2027** : inscription jamais ouverte à l'automne 2026 ; ordonnances judiciaires successives (ouverture exigée avant le 31/12/2026, période de 30 jours, mais des délais suspendus en appel). **À vérifier tout de suite sur dvprogram.state.gov** : je n'ai pas pu confirmer l'ouverture. Un seul site officiel, une seule inscription par personne, frais annoncés d'1 $. Aucun intermédiaire.
+- **TechGirls** (filles de 15 à 17 ans, Algérie éligible, séjour USA de 4 semaines en juillet) : l'appel 2026 a fermé le 20/01/2026 ; l'appel 2027 n'a pas été trouvé : suivre techgirlsglobal.org (en 2026 : ouverture 11/12, clôture 20/01). Concerne Leila seulement (Jawad a 18 ans).
+- **Youth Ambassadors / YLPA** : lycéens de 15 à 18 ans qui ont encore au moins un semestre de lycée après le séjour : ne convient pas à des élèves de terminale (bac en juin 2027).
