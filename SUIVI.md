@@ -81,3 +81,5 @@ Les convocations (PDF) ne sont pas dans le dépôt car elles contiennent les num
 
 ### Règle du propriétaire (29/12/2026)
 Ne rien écarter d'office : YYGS (06/01/2027), YYAS (20/01/2027), YLPA et Youth Ambassadors restent **à tenter sous réserve** d'éligibilité. Claude signale la réserve, la famille décide.
+
+- Veille ajoutée (29/12) : Youth Ambassadors Algérie (appel 2026 fermé le 08/12/2025, 2027 non annoncé), UNAOC Generation Dialogue (Jawad, 18-35 ans, 15/01/2027, à confirmer). Récap Excel : `Recap_Campus_France_et_bourses.xlsx`.
